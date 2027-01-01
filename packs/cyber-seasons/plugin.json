@@ -1,0 +1,17 @@
+{
+  "name": "cyber-seasons",
+  "displayName": "Cyber Seasons",
+  "description": "Four neon-drenched cyberpunk seasonal moods (Cyber Autumn Overdrive, Cyber Winter Holo, Cyber Spring Prism, Cyber Summer Pulse) with full 18-seed palettes and 18 Prism syntax tokens, tuned for WCAG AA contrast on OLED-dark backgrounds.",
+  "version": "1.0.0",
+  "author": {
+    "name": "zainrizvi0611-cmd",
+    "url": "https://github.com/zainrizvi0611-cmd"
+  },
+  "homepage": "https://github.com/zainrizvi0611-cmd/agy-themes",
+  "repository": "https://github.com/zainrizvi0611-cmd/agy-themes",
+  "suggestedPrompts": [
+    "Apply the Cyber Autumn Overdrive theme from Cyber Seasons",
+    "Switch to Cyber Winter Holo for a deep-space neon terminal",
+    "Preview Cyber Spring Prism and Cyber Summer Pulse palettes"
+  ]
+}

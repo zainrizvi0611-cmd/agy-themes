@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "license": "MIT",
+  "tags": [
+    "cyberpunk",
+    "neon",
+    "seasons",
+    "dark",
+    "high-contrast",
+    "oled",
+    "terminal"
+  ],
+  "testedOn": {
+    "desktopAppVersion": "2.42.0",
+    "cliCompatible": true
+  }
+}
